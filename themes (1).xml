@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.PyqByManvi" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.PyqByManvi.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#1E2952</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.PyqByManvi</item>
+    </style>
+</resources>
